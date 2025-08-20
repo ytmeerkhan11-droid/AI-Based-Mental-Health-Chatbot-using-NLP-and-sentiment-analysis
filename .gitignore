@@ -1,0 +1,6 @@
+# .gitignore file
+# need to add ignore for pycache's
+context.txt
+conversation.txt
+setup.txt
+funn_test.txt
